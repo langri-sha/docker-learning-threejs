@@ -1,4 +1,4 @@
-FROM node:24.22.3
+FROM node:26.14.0
 MAINTAINER Filip Dupanović <filip.dupanovic@gmail.com>
 
 RUN \
